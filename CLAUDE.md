@@ -71,3 +71,4 @@ Background, research question and success criteria: `docs/research.md`
 
 ## Decisions log
 - 2026-12-04: Project started from the design canvas "Maintenance agent – tenant screens".
+- 2026-12-04: Code hosted in a public GitHub repo on the MikeMavrok1 account; never commit study data or `.env*` files.
