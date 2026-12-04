@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Start of chat</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0E5566}a:hover{color:#0A3F4B}
+button,input{font-family:inherit}
+input::placeholder{color:#475467}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; background: #F3F5F7; font-family: 'Inter', system-ui, sans-serif; color: #101828; overflow: hidden">
+
+  <header style="display: flex; align-items: center; justify-content: space-between; padding: 12px 8px 12px 16px; background: #FFFFFF; border-bottom: 1px solid #E4E7EC">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <div style="width: 36px; height: 36px; border-radius: 18px; background: #E6F4F7; color: #0E7490; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
+      </div>
+      <div style="display: flex; flex-direction: column">
+        <h1 style="margin: 0; font-size: 16px; font-weight: 600; line-height: 20px">Maintenance</h1>
+        <span style="font-size: 12px; color: #475467; line-height: 16px">Kastanjelaan 12 · Apt 14</span>
+      </div>
+    </div>
+    <button aria-label="Past issues" style="width: 44px; height: 44px; border: none; border-radius: 22px; background: transparent; color: #475467; display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+    </button>
+  </header>
+
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px 6px 16px; background: #F0F9FB; border-bottom: 1px solid #D5ECF1">
+    <span style="display: flex; align-items: center; gap: 6px; font-size: 13px; color: #0E5566">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9.5 13.5h.01M14.5 13.5h.01"/></svg>
+      You're talking to an AI
+    </span>
+    <button style="min-height: 44px; display: flex; align-items: center; gap: 6px; padding: 0 12px; border-radius: 22px; background: #FFFFFF; border: 1px solid #B9DDE6; color: #0E5566; font-size: 13px; font-weight: 600; cursor: pointer">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      Talk to a person
+    </button>
+  </div>
+
+  <main style="flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 16px; overflow: hidden">
+    <span style="align-self: center; font-size: 12px; color: #475467">Today</span>
+
+    <div style="align-self: flex-start; max-width: 300px; box-sizing: border-box; padding: 10px 14px; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 4px 16px 16px 16px; font-size: 15px; line-height: 22px; display: flex; flex-direction: column; gap: 6px">
+      <p style="margin: 0">Hi Sam, I'm the maintenance assistant for your building. I'm an AI, not a person.</p>
+      <p style="margin: 0">Your landlord, Henk Bakker, can see this chat.</p>
+    </div>
+
+    <div style="align-self: flex-start; max-width: 300px; box-sizing: border-box; padding: 10px 14px; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 4px 16px 16px 16px; font-size: 15px; line-height: 22px">
+      <p style="margin: 0">What's wrong? Tap one, or tell me in your own words.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+      <button style="height: 56px; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D0D5DD; border-radius: 14px; font-size: 15px; font-weight: 600; color: #101828; cursor: pointer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+        Water leak
+      </button>
+      <a href="FollowUp.dc.html" style="height: 56px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D0D5DD; border-radius: 14px; font-size: 15px; font-weight: 600; color: #101828; text-decoration: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.7 1.2 2.7 2.5 3 0-3-1-5.5 0-8z"/></svg>
+        No heating
+      </a>
+      <button style="height: 56px; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D0D5DD; border-radius: 14px; font-size: 15px; font-weight: 600; color: #101828; cursor: pointer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>
+        Electricity
+      </button>
+      <button style="height: 56px; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D0D5DD; border-radius: 14px; font-size: 15px; font-weight: 600; color: #101828; cursor: pointer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#0E7490" stroke="none" aria-hidden="true"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>
+        Something else
+      </button>
+    </div>
+
+    <button style="height: 56px; display: flex; align-items: center; justify-content: center; gap: 10px; background: #E6F4F7; border: 1.5px dashed #0E7490; border-radius: 14px; font-size: 15px; font-weight: 600; color: #0E5566; cursor: pointer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+      Take or add a photo
+    </button>
+
+    <div style="display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; background: #FEF0E6; border: 1px solid #F9C9A7; border-radius: 14px">
+      <div style="display: flex; gap: 10px; align-items: flex-start">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B54708" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>
+        <p style="margin: 0; font-size: 14px; line-height: 20px; color: #7A2E0E">Water pouring in, a gas smell or sparks? Don't wait for the chat.</p>
+      </div>
+      <button style="height: 44px; display: flex; align-items: center; justify-content: center; gap: 8px; background: #B54708; border: none; border-radius: 10px; color: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>
+        Call the emergency line
+      </button>
+    </div>
+  </main>
+
+  <div style="display: flex; align-items: center; gap: 8px; padding: 12px 12px 16px; background: #FFFFFF; border-top: 1px solid #E4E7EC">
+    <button aria-label="Add a photo" style="width: 48px; height: 48px; flex: none; border-radius: 24px; background: #0E7490; border: none; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+    </button>
+    <label style="flex: 1; min-width: 0; display: flex; align-items: center; height: 48px; box-sizing: border-box; padding: 0 16px; border-radius: 24px; background: #F3F5F7; border: 1px solid #E4E7EC; position: relative">
+      <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Message</span>
+      <input type="text" placeholder="Describe what's wrong…" style="flex: 1; min-width: 0; border: none; background: transparent; font-size: 15px; color: #101828; outline: none">
+    </label>
+    <button aria-label="Send" style="width: 44px; height: 44px; flex: none; border-radius: 22px; background: transparent; border: none; color: #0E7490; display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg>
+    </button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

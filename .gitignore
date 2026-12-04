@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# personal Claude Code notes
+CLAUDE.local.md
+
+# dependencies and builds
+node_modules/
+.next/
+dist/
+coverage/
+
+# OS
+.DS_Store
